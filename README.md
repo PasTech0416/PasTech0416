@@ -36,7 +36,8 @@ Spiego **cybersecurity ed ethical hacking in modo semplice**, con guide pratiche
 ## 🔗 Dove trovarmi
 
 - 🌐 **Sito e guide:** [PasTech](https://pastech0416.github.io/PasTech.github.io/)
-- 📣 **Guide su Telegram:** [t.me/pastechguide](https://t.me/pastechguide)
-- 📸 **Instagram:** [@pastech0416](https://www.instagram.com/pastech0416/)
-- ▶️ **YouTube:** [@PasTech0416](https://www.youtube.com/@PasTech0416)
-- 🎵 **TikTok:** [@pastech0416](https://www.tiktok.com/@pastech0416)
+- 📣 **Canale Telegram:** [PasTech su Telegram](https://t.me/+K8vv_vHVXo4yMmFk)
+- 📸 **Instagram:** [@_pastech_](https://www.instagram.com/_pastech_/)
+- ▶️ **YouTube:** [@Pas-Tech](https://www.youtube.com/@Pas-Tech)
+- 🎵 **TikTok:** [@_pastech_](https://www.tiktok.com/@_pastech_)
+- 🧵 **Threads:** [@_pastech_](https://www.threads.net/@_pastech_)
