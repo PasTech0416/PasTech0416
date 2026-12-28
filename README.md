@@ -41,3 +41,5 @@ Spiego **cybersecurity ed ethical hacking in modo semplice**, con guide pratiche
 - ▶️ **YouTube:** [`@Pas-Tech`](https://www.youtube.com/@Pas-Tech)
 - 🎵 **TikTok:** [`@_pastech_`](https://www.tiktok.com/@_pastech_)
 - 🧵 **Threads:** [`@_pastech_`](https://www.threads.net/@_pastech_)
+- 📌 **Pinterest:** [`pastech_cybersecurity`](https://it.pinterest.com/pastech_cybersecurity/)
+- 💬 **Discord:** [Server PasTech](https://discord.gg/WuVKhbgBH)
